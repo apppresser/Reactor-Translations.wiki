@@ -5,8 +5,6 @@ Create a wiki page for your translation and enter the translated strings and we 
 
 ##Spanish Translation Example:
 
-Rename the folder es and the internal file es.json.
-
 ```
 [
     {
