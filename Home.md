@@ -5,10 +5,6 @@ Create a wiki page for your translation and enter the translated strings and we 
 
 ##Spanish Translation Example:
 
-```
-[
-    {
-        "purchase_button": "Comprar",
-        "back_button": "Retroceder"
-    }
-]
+"purchase_button": "Comprar"
+
+"back_button": "Retroceder"
