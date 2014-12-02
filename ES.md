@@ -1,6 +1,6 @@
-"purchase_button": "Purchase"
+"purchase_button": "Comprar"
 
-"back_button": "Back"
+"back_button": "Retroceder"
 
 "offline_header": "You are offline"
 
