@@ -13,3 +13,7 @@
 "share_error_body": "Veuillez essayer à nouveau.."
 
 "no_data": "Désolé, mais il semble qu'il n'y ait rien à afficher ici.
+
+**"comment_status": "sorry, comments are closed."**
+        
+**"woo_sale": "Sale!"**
