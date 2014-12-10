@@ -14,6 +14,6 @@
 
 "no_data": "Δυστυχώς, δεν υπάρχει περιεχόμενο."
 
-**"comment_status": "sorry, comments are closed."**
+"comment_status": "Συγγνώμη, τα σχόλια είναι κλειστά."
         
-**"woo_sale": "Sale!"**
+"woo_sale": "εκπτώσεις!"
