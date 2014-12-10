@@ -13,3 +13,7 @@
 "share_error_body": "Please try again.."
 
 "no_data": "Sorry, there doesn't seem to be anything to display here.
+
+"comment_status": "sorry, comments are closed."
+        
+"woo_sale": "Sale!"
