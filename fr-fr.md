@@ -14,6 +14,6 @@
 
 "no_data": "Désolé, mais il semble qu'il n'y ait rien à afficher ici.
 
-**"comment_status": "sorry, comments are closed."**
+"comment_status": "Désolé, les commentaires sont fermés."
         
-**"woo_sale": "Sale!"**
+"woo_sale": "Mettre en vente!"
