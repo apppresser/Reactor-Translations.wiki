@@ -1,5 +1,4 @@
-[
-    {
+        
         "purchase_button": "Bleje",
         "back_button": "Kthehu",
         "offline_header": "Ju jeni i ç'kyçur",
@@ -10,5 +9,3 @@
         "no_data": "Nuk janë shfaqur gjitha të dhënat.",
         "comment_status": "Komentet jane te ndalura.",
         "woo_sale": "Shitje!"
-    }
-]
