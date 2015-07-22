@@ -17,3 +17,5 @@
 "comment_status": "sorry, comments are closed."
         
 "woo_sale": "Sale!"
+
+"podcast_button": "Play"
