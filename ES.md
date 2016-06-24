@@ -1,15 +1,21 @@
 "purchase_button": "Comprar"
 
-"back_button": "Retroceder"
+"back_button": "Atrás"
 
-"offline_header": "You are offline"
+"offline_header": "Sin conexión a Internet"
 
-"offline_body": "App functionality will be limited."
+"offline_body": "La funcionalidad de la aplicación estará limitada."
 
-"ptr_text": "Pull to refresh..."
+"ptr_text": "Tire para refrescar..."
 
-"share_error_header": "Oops, share didn/'t go through."
+"share_error_header": "Error, no se ha podido compartir."
 
-"share_error_body": "Please try again.."
+"share_error_body": "Intente de nuevo más tarde.."
 
-"no_data": "Sorry, there doesn't seem to be anything to display here.
+"no_data": "Lo sentimos, no parece haber nada para mostrar aquí."
+
+"comment_status": "Lo sentimos, los comentarios están deshabilitados."
+
+"woo_sale": "Oferta!"
+
+"podcast_button": "Reproducir"
